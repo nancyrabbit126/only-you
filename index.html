@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>只向我低头 · 视觉小说</title><meta name="theme-color" content="#101a30">
+<link rel="preload" as="image" href="cover.webp" fetchpriority="high"><link rel="stylesheet" href="style.css">
+<body>
+<main id="home">
+<header><span class="logo"><svg viewBox="0 0 36 32" style="width:35px;height:32px"><path d="M18 28Q11 22 2 23V6Q11 5 18 11V28Q24 22 34 23V6Q30 6 27 7M6 10Q10 10 14 13M6 15Q10 15 14 18"/><path fill="currentColor" stroke="none" d="M23 0Q24 7 30 8Q24 9 23 16Q22 9 16 8Q22 7 23 0"/></svg>视觉小说</span><button class="circle full" title="全屏" aria-label="全屏"></button></header>
+<section>
+<div class="english">ONLY FOR YOU</div>
+<h1>只向我低头</h1>
+<div class="orn"><i></i>✧<i></i></div>
+<p>你去哪里，我就找到哪里。</p>
+<button id="start"><span>开始阅读</span><svg viewBox="0 0 32 20"><path d="M1 10H29L20 3M29 10L20 17"/></svg></button>
+<nav><button class="toc">章节目录</button><b></b><button class="gallery">画廊</button></nav>
+</section></main>
+<article hidden>
+<div id="fog"></div><div id="stage"><img id="scene" alt="剧情插画"></div>
+<header><button id="back" aria-label="返回封面">封面</button><div id="chapter"></div><button id="hide" aria-label="隐藏文字"></button></header>
+<div id="panel"><div id="words"></div><footer><button id="prev" aria-label="上一页"></button><button id="count"></button><button class="toc" aria-label="章节目录"></button><button class="gallery" aria-label="画廊"></button><button id="auto">自动</button><button id="next" aria-label="下一页"></button></footer><div id="line"></div></div>
+</article>
+<dialog><header><h2></h2><button class="close" aria-label="关闭">×</button></header><div id="items"></div></dialog>
+<div hidden id="big"><img alt="插画欣赏"><button class="close" aria-label="关闭">×</button><button id="left">‹</button><button id="right">›</button><button id="jump">阅读此处</button></div>
+<script defer src="book.js"></script><script defer src="app.js"></script></body></html>
